@@ -1,0 +1,57 @@
+{
+  "needs_review": false,
+  "why": "A letter that rejects a request. Written after the first real run, to check the email fix on text it was not tuned on.",
+  "fields": {
+    "project_name": {
+      "value": "Lakeview Library Roof",
+      "evidence": "Lakeview Library Roof"
+    },
+    "contract_number": {
+      "value": "LL-3302",
+      "evidence": "contract # LL-3302"
+    },
+    "change_order_number": {
+      "value": "5",
+      "evidence": "change order request 5"
+    },
+    "date": {
+      "value": "2026-01-14",
+      "evidence": "dated 14 January 2026"
+    },
+    "requested_by": {
+      "value": "Tom Becker",
+      "evidence": "You asked for"
+    },
+    "description": {
+      "value": "Thicker insulation boards over the reading room.",
+      "evidence": "thicker insulation boards over the reading room"
+    },
+    "amount": {
+      "value": 9300.0,
+      "evidence": "You asked for $9,300.00 extra"
+    },
+    "schedule_impact_days": {
+      "value": 3,
+      "evidence": "3 more days"
+    },
+    "approval_status": {
+      "value": "rejected",
+      "evidence": "this one is rejected"
+    }
+  },
+  "checks": {
+    "original_contract_sum": null,
+    "net_previous_changes": null,
+    "contract_sum_before": null,
+    "contract_sum_after": null,
+    "line_items": [],
+    "contract_date": null,
+    "signatures": []
+  },
+  "also_accept": {
+    "requested_by": [
+      "Becker Roofing",
+      "Tom"
+    ]
+  }
+}

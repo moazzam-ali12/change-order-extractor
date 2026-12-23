@@ -1,0 +1,39 @@
+{
+  "project_name": {
+    "value": "Elm Street Garage",
+    "confidence": 0.95
+  },
+  "contract_number": {
+    "value": "EG-77",
+    "confidence": 0.95
+  },
+  "change_order_number": {
+    "value": "12",
+    "confidence": 0.95
+  },
+  "date": {
+    "value": "2026-02-10",
+    "confidence": 0.95
+  },
+  "requested_by": {
+    "value": "Parkway Builders",
+    "confidence": 0.95
+  },
+  "description": {
+    "value": "Add two EV charging stations on level 1.",
+    "confidence": 0.95
+  },
+  "amount": {
+    "value": 18250.0,
+    "confidence": 0.99
+  },
+  "schedule_impact_days": {
+    "value": 6,
+    "confidence": 0.95
+  },
+  "approval_status": {
+    "value": "pending",
+    "confidence": 0.95
+  },
+  "needs_review": false
+}

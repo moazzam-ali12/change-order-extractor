@@ -1,0 +1,88 @@
+{
+  "needs_review": false,
+  "why": "Consistent. Unsigned, so it is pending.",
+  "fields": {
+    "project_name": {
+      "value": "SR 530 Utility Crossing",
+      "evidence": "Project Name: SR 530 Utility Crossing"
+    },
+    "contract_number": {
+      "value": null,
+      "evidence": ""
+    },
+    "change_order_number": {
+      "value": "2",
+      "evidence": "Change Order #2"
+    },
+    "date": {
+      "value": "2025-11-05",
+      "evidence": "Date: 11/5/2025"
+    },
+    "requested_by": {
+      "value": null,
+      "evidence": ""
+    },
+    "description": {
+      "value": "Change order #1 didn't reflect WSST. This is the addition of the sales tax of the additional work in Change Order #1.",
+      "evidence": "addition of the sales tax of the additional work in Change Order #1"
+    },
+    "amount": {
+      "value": 1097.27,
+      "evidence": "Amount of This Change: $ 1,097.27"
+    },
+    "schedule_impact_days": {
+      "value": 0,
+      "evidence": "Contract time is: Unchanged"
+    },
+    "approval_status": {
+      "value": "pending",
+      "evidence": "APPROVALS (not valid until signed by Agency)"
+    }
+  },
+  "checks": {
+    "original_contract_sum": 161758.3,
+    "net_previous_changes": null,
+    "contract_sum_before": 161758.3,
+    "contract_sum_after": 162855.57,
+    "line_items": [],
+    "contract_date": null,
+    "signatures": [
+      {
+        "party": "Contractor",
+        "signed": false,
+        "date": null
+      },
+      {
+        "party": "Reviewer",
+        "signed": false,
+        "date": null
+      },
+      {
+        "party": "Agency",
+        "signed": false,
+        "date": null
+      }
+    ]
+  },
+  "also_accept": {
+    "requested_by": [
+      "IT; Bryan Terry, Director",
+      "Bryan Terry",
+      "IT"
+    ]
+  },
+  "distractors": {
+    "contract_number": {
+      "value": "IT24.7",
+      "evidence": "Project No: IT24.7"
+    },
+    "amount": {
+      "value": 11798.7,
+      "evidence": "Change Order No. 1 ($11,798.70)"
+    },
+    "date": {
+      "value": "2025-11-10",
+      "evidence": "November 10, 2025"
+    }
+  }
+}

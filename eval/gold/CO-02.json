@@ -1,0 +1,109 @@
+{
+  "needs_review": true,
+  "why": "The new contract sum is misprinted: 676,835.23 - 17,180.23 is 659,655.00, not 643,655.00.",
+  "fields": {
+    "project_name": {
+      "value": "24-216 Bridge 158",
+      "evidence": "PROJECT NAME: 24-216 Bridge 158"
+    },
+    "contract_number": {
+      "value": null,
+      "evidence": ""
+    },
+    "change_order_number": {
+      "value": "1",
+      "evidence": "CONTRACT CHANGE ORDER NO.: 1"
+    },
+    "date": {
+      "value": "2026-10-16",
+      "evidence": "DATE: 10/16/2026"
+    },
+    "requested_by": {
+      "value": "Hoosier Pride Excavating Inc.",
+      "evidence": "FROM: Hoosier Pride Excavating Inc."
+    },
+    "description": {
+      "value": "Bridge Replacement. Overrun and Underrun explanations. Guardrail design error.",
+      "evidence": "Overrun and Underrun explanations. Guardrail design error."
+    },
+    "amount": {
+      "value": -17180.23,
+      "evidence": "Contract Sum will be increased/decreased by this Change Order $ (17,180.23)"
+    },
+    "schedule_impact_days": {
+      "value": 0,
+      "evidence": "Net increased/decreased resulting from this Change Order 0 Days"
+    },
+    "approval_status": {
+      "value": "pending",
+      "evidence": "Approved:"
+    }
+  },
+  "checks": {
+    "original_contract_sum": null,
+    "net_previous_changes": null,
+    "contract_sum_before": 676835.23,
+    "contract_sum_after": 643655,
+    "line_items": [
+      -1844.25,
+      -2500,
+      9246.54,
+      -4810,
+      2700,
+      -1120,
+      -4500,
+      4138.2,
+      -550,
+      270,
+      228,
+      -1980,
+      -2421.9,
+      -12163.32,
+      280.5,
+      -1050,
+      -1800,
+      396,
+      -1100,
+      -1100,
+      2500
+    ],
+    "contract_date": null,
+    "signatures": [
+      {
+        "party": "Engineer",
+        "signed": false,
+        "date": null
+      },
+      {
+        "party": "Contractor",
+        "signed": false,
+        "date": null
+      },
+      {
+        "party": "Commissioners",
+        "signed": false,
+        "date": null
+      },
+      {
+        "party": "Auditor",
+        "signed": false,
+        "date": null
+      }
+    ]
+  },
+  "also_accept": {
+    "requested_by": [
+      "Dustin Bewley (Parsons)"
+    ]
+  },
+  "distractors": {
+    "contract_number": {
+      "value": "24-216",
+      "evidence": "Boone County Project 24-216"
+    },
+    "amount": {
+      "value": -33180.23,
+      "evidence": "New Contract Sum including this Change Order $ 643,655.00"
+    }
+  }
+}

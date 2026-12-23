@@ -1,0 +1,39 @@
+{
+  "project_name": {
+    "value": "Plaza Building Chiller Replacement",
+    "confidence": 0.95
+  },
+  "contract_number": {
+    "value": null,
+    "confidence": 0.9
+  },
+  "change_order_number": {
+    "value": "1",
+    "confidence": 0.95
+  },
+  "date": {
+    "value": "2024-05-14",
+    "confidence": 0.95
+  },
+  "requested_by": {
+    "value": null,
+    "confidence": 0.9
+  },
+  "description": {
+    "value": "Remove the sweeper piping on the roof and relocate the Easy Water System to the basement; relocate valves to existing Chiller-3 to utilize it during the swap out, then demo Chiller-1 and 3; freeze heating water lines due to defective valves; and extend contract time for additional testing of the chillers.",
+    "confidence": 0.95
+  },
+  "amount": {
+    "value": -18542.0,
+    "confidence": 0.99
+  },
+  "schedule_impact_days": {
+    "value": 90,
+    "confidence": 0.95
+  },
+  "approval_status": {
+    "value": "pending",
+    "confidence": 0.95
+  },
+  "needs_review": false
+}

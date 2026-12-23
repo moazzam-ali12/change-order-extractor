@@ -1,0 +1,39 @@
+{
+  "project_name": {
+    "value": "Lakeview Library Roof",
+    "confidence": 0.95
+  },
+  "contract_number": {
+    "value": "LL-3302",
+    "confidence": 0.95
+  },
+  "change_order_number": {
+    "value": "5",
+    "confidence": 0.95
+  },
+  "date": {
+    "value": "2026-01-14",
+    "confidence": 0.95
+  },
+  "requested_by": {
+    "value": "Tom Becker, Becker Roofing",
+    "confidence": 0.95
+  },
+  "description": {
+    "value": "Thicker insulation boards over the reading room.",
+    "confidence": 0.95
+  },
+  "amount": {
+    "value": 9300.0,
+    "confidence": 0.95
+  },
+  "schedule_impact_days": {
+    "value": 3,
+    "confidence": 0.95
+  },
+  "approval_status": {
+    "value": "rejected",
+    "confidence": 0.95
+  },
+  "needs_review": false
+}

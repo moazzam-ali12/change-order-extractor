@@ -1,0 +1,67 @@
+{
+  "needs_review": false,
+  "why": "Credit written in words, days removed.",
+  "fields": {
+    "project_name": {
+      "value": "Harbor Clinic Fit-Out",
+      "evidence": "Harbor Clinic Fit-Out"
+    },
+    "contract_number": {
+      "value": "HC-2025-118",
+      "evidence": "Contract No. HC-2025-118"
+    },
+    "change_order_number": {
+      "value": "7",
+      "evidence": "Change Order No. 7"
+    },
+    "date": {
+      "value": "2026-03-03",
+      "evidence": "Date: March 3, 2026"
+    },
+    "requested_by": {
+      "value": "Maria Lopez",
+      "evidence": "From: Maria Lopez"
+    },
+    "description": {
+      "value": "Delete the lobby water feature.",
+      "evidence": "delete the lobby water feature"
+    },
+    "amount": {
+      "value": -12400.0,
+      "evidence": "credit of $12,400.00"
+    },
+    "schedule_impact_days": {
+      "value": -4,
+      "evidence": "shorten the schedule by 4 days"
+    },
+    "approval_status": {
+      "value": "approved",
+      "evidence": "Signed by both parties and approved"
+    }
+  },
+  "checks": {
+    "original_contract_sum": null,
+    "net_previous_changes": null,
+    "contract_sum_before": 980000,
+    "contract_sum_after": 967600,
+    "line_items": [],
+    "contract_date": null,
+    "signatures": [
+      {
+        "party": "Owner",
+        "signed": true,
+        "date": "2026-03-03"
+      },
+      {
+        "party": "Contractor",
+        "signed": true,
+        "date": "2026-03-03"
+      }
+    ]
+  },
+  "also_accept": {
+    "requested_by": [
+      "Northgate"
+    ]
+  }
+}

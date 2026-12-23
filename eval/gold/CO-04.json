@@ -1,0 +1,97 @@
+{
+  "needs_review": false,
+  "why": "Consistent. The owner has not signed, so it is pending.",
+  "fields": {
+    "project_name": {
+      "value": "RFB 2023-144 Plaza Building Chiller Replacement",
+      "evidence": "RFB 2023-144 Plaza Building Chiller Replacement"
+    },
+    "contract_number": {
+      "value": null,
+      "evidence": ""
+    },
+    "change_order_number": {
+      "value": "1",
+      "evidence": "Change Order Number: 1"
+    },
+    "date": {
+      "value": "2024-05-14",
+      "evidence": "Date: 5/14/2024"
+    },
+    "requested_by": {
+      "value": null,
+      "evidence": ""
+    },
+    "description": {
+      "value": "Removing the sweeper piping on the roof and relocating the Easy Water System to the basement, relocating valves to the existing Chiller-3, freezing the heating water lines, and a contract time extension for additional testing of the chillers.",
+      "evidence": "Scope of work includes removing the sweeper piping on the roof and relocating the Easy Water System"
+    },
+    "amount": {
+      "value": -18542.0,
+      "evidence": "by this Change Order in the amount of $ (18,542.00)"
+    },
+    "schedule_impact_days": {
+      "value": 90,
+      "evidence": "The Contract Time will be (increased) (decreased) (unchanged) by ( 90 ) days."
+    },
+    "approval_status": {
+      "value": "pending",
+      "evidence": "NOT VALID UNTIL SIGNED BY THE ARCHITECT, CONTRACTOR AND OWNER."
+    }
+  },
+  "checks": {
+    "original_contract_sum": 2548186,
+    "net_previous_changes": 0,
+    "contract_sum_before": 2548186,
+    "contract_sum_after": 2529644,
+    "line_items": [
+      -8739,
+      -8030,
+      -18440,
+      406,
+      6160,
+      255,
+      326,
+      2126,
+      7394
+    ],
+    "contract_date": "2023-08-31",
+    "signatures": [
+      {
+        "party": "Architect",
+        "signed": true,
+        "date": "2024-05-15"
+      },
+      {
+        "party": "Contractor",
+        "signed": true,
+        "date": "2024-05-14"
+      },
+      {
+        "party": "Owner",
+        "signed": false,
+        "date": null
+      }
+    ]
+  },
+  "also_accept": {
+    "requested_by": [
+      "Endur Contractors LLC",
+      "Brad Neely"
+    ]
+  },
+  "distractors": {
+    "schedule_impact_days": {
+      "value": 75,
+      "evidence": "seventy-five (75) days for this work"
+    },
+    "amount": {
+      "value": 18542,
+      "evidence": "Decreased Project Cost by $18,542.00"
+    },
+    "contract_number": {
+      "value": "2023-144",
+      "evidence": "RFB 2023-144 Plaza Building Chiller Replacement"
+    }
+  }
+}

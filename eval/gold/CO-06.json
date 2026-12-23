@@ -1,0 +1,91 @@
+{
+  "needs_review": true,
+  "why": "The cost breakdown adds up to 78,043, not 77,583. One signature line is blank and the other is dated a day before the change order.",
+  "fields": {
+    "project_name": {
+      "value": "Active Adult Center",
+      "evidence": "Active Adult Center"
+    },
+    "contract_number": {
+      "value": "24-102",
+      "evidence": "Contract Number: 24-102"
+    },
+    "change_order_number": {
+      "value": "6",
+      "evidence": "Change Order# SIX"
+    },
+    "date": {
+      "value": "2024-09-27",
+      "evidence": "This change order, made this 9/27/2024"
+    },
+    "requested_by": {
+      "value": null,
+      "evidence": ""
+    },
+    "description": {
+      "value": "PR-05 Parking area changes.",
+      "evidence": "PR-05 Parking area changes"
+    },
+    "amount": {
+      "value": 77583.0,
+      "evidence": "Amount of this contract Change Order $77,583.00"
+    },
+    "schedule_impact_days": {
+      "value": null,
+      "evidence": ""
+    },
+    "approval_status": {
+      "value": "pending",
+      "evidence": "Not valid until signed by both parties"
+    }
+  },
+  "checks": {
+    "original_contract_sum": 4744616,
+    "net_previous_changes": 26271.88,
+    "contract_sum_before": 4770887.88,
+    "contract_sum_after": 4848470.88,
+    "line_items": [
+      5800,
+      42851,
+      7500,
+      3251,
+      2800,
+      4680,
+      11161
+    ],
+    "contract_date": null,
+    "signatures": [
+      {
+        "party": "Contractor",
+        "signed": false,
+        "date": null
+      },
+      {
+        "party": "Owner",
+        "signed": true,
+        "date": "2024-09-26"
+      }
+    ]
+  },
+  "also_accept": {
+    "requested_by": [
+      "Bill Dewees",
+      "DeWees Construction Inc.",
+      "Dewees Construction"
+    ]
+  },
+  "distractors": {
+    "amount": {
+      "value": 66882,
+      "evidence": "Subtotal $66,882.00"
+    },
+    "date": {
+      "value": "2024-09-26",
+      "evidence": "Thursday, September 26, 2024"
+    },
+    "contract_number": {
+      "value": "2414",
+      "evidence": "Project#: 2414"
+    }
+  }
+}

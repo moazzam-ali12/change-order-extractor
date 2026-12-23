@@ -1,0 +1,60 @@
+{
+  "needs_review": true,
+  "why": "Most fields are missing and must be null.",
+  "fields": {
+    "project_name": {
+      "value": null,
+      "evidence": ""
+    },
+    "contract_number": {
+      "value": null,
+      "evidence": ""
+    },
+    "change_order_number": {
+      "value": null,
+      "evidence": ""
+    },
+    "date": {
+      "value": null,
+      "evidence": ""
+    },
+    "requested_by": {
+      "value": "owner",
+      "evidence": "owner wants it done"
+    },
+    "description": {
+      "value": "Extra drywall in rooms 4 and 5.",
+      "evidence": "extra drywall in rooms 4 and 5"
+    },
+    "amount": {
+      "value": null,
+      "evidence": ""
+    },
+    "schedule_impact_days": {
+      "value": null,
+      "evidence": ""
+    },
+    "approval_status": {
+      "value": null,
+      "evidence": ""
+    }
+  },
+  "checks": {
+    "original_contract_sum": null,
+    "net_previous_changes": null,
+    "contract_sum_before": null,
+    "contract_sum_after": null,
+    "line_items": [],
+    "contract_date": null,
+    "signatures": []
+  },
+  "also_accept": {
+    "requested_by": [
+      "Owner",
+      "owner"
+    ],
+    "approval_status": [
+      "pending"
+    ]
+  }
+}

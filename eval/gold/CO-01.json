@@ -1,0 +1,86 @@
+{
+  "needs_review": true,
+  "why": "Contract date (Nov 2025) is later than the change order date (Apr 2025).",
+  "fields": {
+    "project_name": {
+      "value": "Ayres Natural Bridge Park Irrigation",
+      "evidence": "Ayres Natural Bridge Park Irrigation"
+    },
+    "contract_number": {
+      "value": null,
+      "evidence": ""
+    },
+    "change_order_number": {
+      "value": "3",
+      "evidence": "CHANGE ORDER NUMBER: 3"
+    },
+    "date": {
+      "value": "2025-04-11",
+      "evidence": "DATE: April 11, 2025"
+    },
+    "requested_by": {
+      "value": null,
+      "evidence": ""
+    },
+    "description": {
+      "value": "Replace standard valve boxes with traffic rated boxes in overflow parking, install metallic conduit at pump inlet pipe, adjust number of sprinklers and valves in response to field conditions.",
+      "evidence": "Replace standard valve boxes with traffic rated boxes"
+    },
+    "amount": {
+      "value": 1779.0,
+      "evidence": "The Contract Sum will be increased by $1,779.00"
+    },
+    "schedule_impact_days": {
+      "value": 0,
+      "evidence": "The Contract Time will be unchanged"
+    },
+    "approval_status": {
+      "value": "pending",
+      "evidence": "BY: DATE:"
+    }
+  },
+  "checks": {
+    "original_contract_sum": 439500,
+    "net_previous_changes": 2620,
+    "contract_sum_before": 442120,
+    "contract_sum_after": 443899,
+    "line_items": [
+      1364,
+      425,
+      275,
+      1015,
+      95,
+      -380,
+      -775,
+      -240
+    ],
+    "contract_date": "2025-11-06",
+    "signatures": [
+      {
+        "party": "Architect",
+        "signed": false,
+        "date": null
+      },
+      {
+        "party": "Contractor",
+        "signed": false,
+        "date": null
+      },
+      {
+        "party": "Owner",
+        "signed": false,
+        "date": null
+      }
+    ]
+  },
+  "distractors": {
+    "date": {
+      "value": "2025-04-03",
+      "evidence": "Thursday, April 3, 2025"
+    },
+    "amount": {
+      "value": 2620,
+      "evidence": "Net change by previous Change Orders $2,620.00"
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "project_name": {
+    "value": "Harbor Clinic Fit-Out",
+    "confidence": 0.95
+  },
+  "contract_number": {
+    "value": "HC-2025-118",
+    "confidence": 0.95
+  },
+  "change_order_number": {
+    "value": "7",
+    "confidence": 0.95
+  },
+  "date": {
+    "value": "2026-03-03",
+    "confidence": 0.95
+  },
+  "requested_by": {
+    "value": "Maria Lopez",
+    "confidence": 0.95
+  },
+  "description": {
+    "value": "Delete the lobby water feature.",
+    "confidence": 0.95
+  },
+  "amount": {
+    "value": -12400.0,
+    "confidence": 0.99
+  },
+  "schedule_impact_days": {
+    "value": -4,
+    "confidence": 0.95
+  },
+  "approval_status": {
+    "value": "approved",
+    "confidence": 0.95
+  },
+  "needs_review": false
+}

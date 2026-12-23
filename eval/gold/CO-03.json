@@ -1,0 +1,92 @@
+{
+  "needs_review": false,
+  "why": "Clean, but a poor scan.",
+  "fields": {
+    "project_name": {
+      "value": "US 101, N of SR 107 Stabilize Slope",
+      "evidence": "US 101/N of SR 107 Stabilize Slope"
+    },
+    "contract_number": {
+      "value": "009430",
+      "evidence": "CONTRACT NO: 009430"
+    },
+    "change_order_number": {
+      "value": "2",
+      "evidence": "CHANGE ORDER NO: 2 SHAFT OBSTRUCTIONS"
+    },
+    "date": {
+      "value": "2019-10-14",
+      "evidence": "DATE: 10/14/19"
+    },
+    "requested_by": {
+      "value": "Engineer",
+      "evidence": "Ordered by Engineer under the terms of Section 1-04.4"
+    },
+    "description": {
+      "value": "Compensation for additional effort associated with loose rip rap obstructions encountered during the drilling of shafts, and schedule recovery to complete the shaft work and embankment.",
+      "evidence": "This change order provides the Contractor compensation for additional effort associated with loose rip rap obstructions"
+    },
+    "amount": {
+      "value": 780000.0,
+      "evidence": "ESTIMATED NET CHANGE THIS ORDER: 780,000.00"
+    },
+    "schedule_impact_days": {
+      "value": 20,
+      "evidence": "Twenty (20) working days are added to the Contract"
+    },
+    "approval_status": {
+      "value": "approved",
+      "evidence": "EXECUTED"
+    }
+  },
+  "checks": {
+    "original_contract_sum": 6650000,
+    "net_previous_changes": null,
+    "contract_sum_before": 6679273.4,
+    "contract_sum_after": 7459273.4,
+    "line_items": [
+      616000,
+      164000
+    ],
+    "contract_date": null,
+    "signatures": [
+      {
+        "party": "Contractor",
+        "signed": true,
+        "date": "2019-10-15"
+      },
+      {
+        "party": "Project Engineer",
+        "signed": true,
+        "date": "2019-10-21"
+      },
+      {
+        "party": "Regional Administrator",
+        "signed": true,
+        "date": "2019-10-22"
+      },
+      {
+        "party": "State Construction Engineer",
+        "signed": true,
+        "date": "2019-10-23"
+      }
+    ]
+  },
+  "also_accept": {
+    "requested_by": [
+      "Karen Boone",
+      "Karen Boone, Project Engineer",
+      "Project Engineer"
+    ]
+  },
+  "distractors": {
+    "amount": {
+      "value": 787198,
+      "evidence": "The total costs to complete the work was estimated to be $787,198."
+    },
+    "date": {
+      "value": "2019-10-10",
+      "evidence": "October 10, 2019"
+    }
+  }
+}
