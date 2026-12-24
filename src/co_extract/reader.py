@@ -1,4 +1,4 @@
-"""Step 1: turn a PDF or text file into pages of text plus page images."""
+"""Read a PDF or text file into pages of text plus a rendered image of each page."""
 import base64
 import io
 import sys
@@ -8,8 +8,8 @@ from pathlib import Path
 import pypdfium2 as pdfium
 import pypdfium2.raw as pdfium_c
 
-MAX_IMAGE_PAGES = 15
-MAX_SIDE_PX = 1600
+MAX_IMAGE_PAGES = 15   # pages sent as images; longer files are flagged for review
+MAX_SIDE_PX = 1600     # long side of a page image, to keep requests a reasonable size
 
 
 class ReadError(Exception):

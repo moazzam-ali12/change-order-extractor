@@ -1,4 +1,4 @@
-"""Step 4: score each field from evidence. The model is never asked how sure it is.
+"""Score each field from evidence. The model is never asked how sure it is.
 
 score = 0.55
         + 0.25 if both readings agree      - 0.25 if they differ
@@ -15,13 +15,15 @@ BASE = 0.55
 AGREE, DIFFER = 0.25, -0.25
 BACKED, NOT_BACKED, UNCHECKABLE = 0.15, -0.20, -0.15
 MATH_OK, MATH_BAD = 0.10, -0.30
-THRESHOLD = 0.70
+THRESHOLD = 0.70   # below this a field goes to review
+# All weights and match thresholds below were set by hand, not fitted (see WRITEUP.md).
 
 LABELS = {  # a label with a value next to it means "null" is probably a miss
     "contract_number": r"contract\s*(?:no|number|#)\s*[.:]*\s*(?=[\w-]*\d)[\w-]{3,}",
     "change_order_number": r"change\s*order\s*(?:no|number|#)\s*[.:]*\s*\d+",
 }
-STOP = set("the a an of to and or in on for is be will this that with by from at as it its are was".split())
+STOP = {"the", "a", "an", "of", "to", "and", "or", "in", "on", "for", "is", "be", "will", "this", "that", "with",
+        "by", "from", "at", "as", "it", "its", "are", "was"}
 
 
 def tokens(s):
@@ -37,6 +39,7 @@ def overlap(needle, haystack):
 def same(name, a, b):
     if a is None or b is None:
         return a is b
+    # Names and descriptions are paraphrased between readings, so they match on shared words, not exactly.
     if name in ("project_name", "requested_by"):
         return max(overlap(a, b), overlap(b, a)) >= 0.75
     if name == "description":
@@ -89,7 +92,10 @@ def backed(name, value, quote, doc):
     return True if ok else (None if scanned else False)
 
 
-STATUS_WORDS = {"approved": r"(?<!not )(approved|executed|accepted)", "rejected": r"reject|denied|declined|turned.{0,4}down"}
+STATUS_WORDS = {
+    "approved": r"(?<!not )(approved|executed|accepted)",
+    "rejected": r"reject|denied|declined|turned.{0,4}down",
+}
 
 
 def status_check(value, signatures, quote, doc):

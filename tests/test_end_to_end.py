@@ -8,6 +8,7 @@ from http.server import BaseHTTPRequestHandler, HTTPServer
 
 import pytest
 from common import ROOT, correct, gold, source
+
 from co_extract import FIELDS, llm, reader
 
 GOLD = gold()

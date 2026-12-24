@@ -1,4 +1,4 @@
-"""Step 2a: a small client for any OpenAI-compatible chat API."""
+"""A small client for any OpenAI-compatible chat API."""
 import json
 import os
 import re
@@ -9,7 +9,9 @@ import requests
 
 DEFAULT_MODEL = "gpt-5.6-terra"
 ANTHROPIC_MODEL = "claude-sonnet-5-6"
-MAX_TOKENS = 8000
+MAX_TOKENS = 8000   # Anthropic's API requires an explicit limit; the OpenAI default is fine
+TIMEOUT = 240       # seconds; a request with several page images can take a while
+RETRIES = 4         # for network errors, 408/409/429 and 5xx, with exponential back-off
 
 
 class LLMError(Exception):
@@ -50,7 +52,7 @@ class Client:
     def ask(self, system, content):
         """Send one request and return the JSON object in the reply."""
         messages = [{"role": "system", "content": system}, {"role": "user", "content": content}]
-        for attempt in range(2):
+        for _ in range(2):
             reply = self._post(messages)
             try:
                 return parse_json(reply)
@@ -61,12 +63,12 @@ class Client:
 
     def _post(self, messages):
         problem = "no reply"
-        for attempt in range(4):
+        for attempt in range(RETRIES):
             body = {"model": self.model, "messages": messages, **self.extra}
             if self.json_mode:
                 body["response_format"] = {"type": "json_object"}
             try:
-                r = requests.post(f"{self.base_url}/chat/completions", json=body, timeout=240,
+                r = requests.post(f"{self.base_url}/chat/completions", json=body, timeout=TIMEOUT,
                                   headers={"Authorization": f"Bearer {self.key}"})
             except requests.RequestException as e:
                 problem = f"cannot reach {self.base_url} ({type(e).__name__})"

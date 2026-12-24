@@ -1,12 +1,12 @@
-"""Step 3: turn whatever the model wrote into clean, comparable values."""
+"""Turn whatever the model wrote into clean, comparable values."""
 import math
 import re
 from datetime import date, datetime
 
 EMPTY = {"", "null", "none", "n/a", "na", "unknown", "not stated", "not specified", "not provided", "-"}
-WORDS = {w: i for i, w in enumerate(
-    "zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen "
-    "sixteen seventeen eighteen nineteen twenty".split())}
+WORDS = {w: i for i, w in enumerate([
+    "zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve",
+    "thirteen", "fourteen", "fifteen", "sixteen", "seventeen", "eighteen", "nineteen", "twenty"])}
 STATUS = {"approved": "approved", "executed": "approved", "accepted": "approved", "pending": "pending",
           "unsigned": "pending", "not approved": "pending", "rejected": "rejected", "denied": "rejected"}
 

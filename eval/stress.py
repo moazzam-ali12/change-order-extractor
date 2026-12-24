@@ -7,6 +7,7 @@ a model makes such errors. For that, see evaluate.py.
 import copy
 
 from common import FIELDS, ROOT, THRESHOLD, auroc, correct, gold, source, table
+
 from co_extract import pipeline, reader
 
 FAKE = {"project_name": "Riverside Tower Phase Two", "contract_number": "ZX-90417", "change_order_number": "41",
@@ -41,8 +42,9 @@ def cases():
             if item["fields"][f]["value"] is not None:
                 yield "missed, one reading", name, f, item, doc, *plant(item, f, None, "", False)
         for f, d in item.get("distractors", {}).items():
-            yield "wrong number from the page, one reading", name, f, item, doc, *plant(item, f, d["value"], d["evidence"], False)
-            yield "wrong number from the page, both readings", name, f, item, doc, *plant(item, f, d["value"], d["evidence"], True)
+            kind = "wrong number from the page"
+            yield f"{kind}, one reading", name, f, item, doc, *plant(item, f, d["value"], d["evidence"], False)
+            yield f"{kind}, both readings", name, f, item, doc, *plant(item, f, d["value"], d["evidence"], True)
 
 
 def main():
@@ -59,10 +61,12 @@ def main():
             slipped.append(f"- {name} `{field}` = `{out[field]['value']}` ({kind}, score {score:.2f})")
     lines = ["# Stress test of the confidence score", "",
              "Planted errors, no model involved. It shows what the score can and cannot notice.", "",
-             "| Planted error | Cases | Average score | Score below threshold | Document flagged |", "|---|---|---|---|---|"]
+             "| Planted error | Cases | Average score | Score below threshold | Document flagged |",
+             "|---|---|---|---|---|"]
     for kind, v in kinds.items():
         n = len(v)
-        lines.append(f"| {kind} | {n} | {sum(x[0] for x in v) / n:.2f} | {sum(x[1] for x in v)}/{n} | {sum(x[2] for x in v)}/{n} |")
+        average, low, flagged = sum(x[0] for x in v) / n, sum(x[1] for x in v), sum(x[2] for x in v)
+        lines.append(f"| {kind} | {n} | {average:.2f} | {low}/{n} | {flagged}/{n} |")
     lines += ["", f"AUROC, right fields against planted errors: {auroc(rows):.2f}", "", table(rows), "",
               "## Errors that got through without a flag", "", *(slipped or ["None."]), ""]
     text = "\n".join(lines)

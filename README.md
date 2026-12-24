@@ -5,7 +5,7 @@ Turns a messy construction change order (PDF or pasted text) into checked JSON.
 ## Run it
 
 ```bash
-make setup                          # once: creates .venv and installs packages (Python 3.10+)
+make setup                          # once: creates .venv and installs packages, including pytest (Python 3.10+)
 export LLM_API_KEY=...              # or copy .env.example to .env and fill it in
 export LLM_BASE_URL=https://api.openai.com/v1
 make extract FILE=path/to/file.pdf  # JSON on stdout, reasons for review on stderr

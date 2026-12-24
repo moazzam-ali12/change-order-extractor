@@ -9,6 +9,8 @@ sys.path.insert(0, str(ROOT / "src"))
 from co_extract import FIELDS, normalize  # noqa: E402
 from co_extract.confidence import THRESHOLD, same  # noqa: E402
 
+__all__ = ["FIELDS", "ROOT", "THRESHOLD", "auroc", "correct", "gold", "source", "table"]
+
 
 def gold():
     return {p.stem: json.loads(p.read_text(encoding="utf-8")) for p in sorted((ROOT / "eval/gold").glob("*.json"))}
@@ -42,7 +44,8 @@ def bands(rows):
         part = [(s, ok) for s, ok in rows if low <= s < high]
         if part:
             n = len(part)
-            out.append((f"{low:.2f} to {min(high, 1):.2f}", n, sum(s for s, _ in part) / n, sum(ok for _, ok in part) / n))
+            average, actually_right = sum(s for s, _ in part) / n, sum(ok for _, ok in part) / n
+            out.append((f"{low:.2f} to {min(high, 1):.2f}", n, average, actually_right))
     return out
 
 

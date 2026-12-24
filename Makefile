@@ -6,7 +6,7 @@ export PYTHONPATH := src
 
 setup:
 	python3 -m venv .venv
-	.venv/bin/python -m pip install -q -r requirements.txt
+	.venv/bin/python -m pip install -q -r requirements-dev.txt
 
 # Prints only the JSON to stdout. Reasons for review go to stderr.
 extract:

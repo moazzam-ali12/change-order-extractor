@@ -6,4 +6,3 @@ __pycache__/
 # The sample PDFs hold real names, emails and signatures. Keep them local.
 samples/*.pdf
 last_run.txt
-try_me.txt

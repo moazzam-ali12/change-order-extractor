@@ -1,10 +1,14 @@
-"""Step 5: checks beyond types. Every problem found is a reason for a human to look."""
+"""Checks beyond types: sums, dates, ranges and signatures. Every problem found is a reason for a person to look."""
 from datetime import date, timedelta
 
 from .confidence import THRESHOLD
 
 CENTS = 0.01
 ROUNDING = 1.00   # breakdowns are often rounded to whole dollars
+# Plausibility limits. Outside them a person should look; they are not rules about the contract itself.
+MAX_AMOUNT = 1e9
+MAX_SHARE_OF_CONTRACT = 0.5
+MAX_DAYS = 1095   # three years
 MUST_HAVE = ("project_name", "change_order_number", "date", "description", "amount", "approval_status")
 
 
@@ -47,9 +51,9 @@ def validate(first, scores, doc, maths_problems, today=None):
     amount = v["amount"]
     base = c["contract_sum_before"] or c["original_contract_sum"]
     if amount is not None:
-        if abs(amount) > 1e9:
+        if abs(amount) > MAX_AMOUNT:
             problems.append("amount: outside the plausible range")
-        elif base and abs(amount) > 0.5 * abs(base):
+        elif base and abs(amount) > MAX_SHARE_OF_CONTRACT * abs(base):
             problems.append("amount: more than half of the contract value")
 
     d = date.fromisoformat(v["date"]) if v["date"] else None
@@ -60,7 +64,7 @@ def validate(first, scores, doc, maths_problems, today=None):
             problems.append(f"date: contract date {c['contract_date']} is after the change order date {d}")
 
     n = v["schedule_impact_days"]
-    if n is not None and abs(n) > 1095:
+    if n is not None and abs(n) > MAX_DAYS:
         problems.append("schedule_impact_days: more than three years")
 
     signatures = c["signatures"]

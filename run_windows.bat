@@ -4,6 +4,7 @@ cd /d "%~dp0"
 title Change-order extractor
 set PYTHONUTF8=1
 set PYTHONPATH=src
+chcp 65001 >nul
 
 if exist .venv\Scripts\python.exe goto packages
 echo [1/4] First-time setup. This can take a few minutes...
@@ -14,7 +15,7 @@ if not exist .venv\Scripts\python.exe (
 )
 :packages
 set PY=.venv\Scripts\python.exe
-%PY% -m pip install -q --disable-pip-version-check -r requirements.txt > last_run.txt 2>&1
+%PY% -m pip install -q --disable-pip-version-check -r requirements-dev.txt > last_run.txt 2>&1
 if errorlevel 1 goto end
 
 echo [2/4] Running the automated tests...
@@ -33,7 +34,7 @@ goto end
 :run
 rem Anthropic keys start with sk-ant- and need Anthropic's address.
 findstr /R /C:"^LLM_API_KEY=sk-ant-" .env >nul && set LLM_BASE_URL=https://api.anthropic.com/v1
-echo [3/4] Reading the papers with the AI. This can take several minutes...
+echo [3/4] Extracting the sample documents. This can take several minutes...
 echo === SAMPLES ===>> last_run.txt
 %PY% -m co_extract.batch samples outputs >> last_run.txt 2>&1
 echo === FIXTURES ===>> last_run.txt

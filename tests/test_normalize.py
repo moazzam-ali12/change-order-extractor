@@ -16,7 +16,9 @@ def test_days_brackets_are_not_a_minus_sign(raw, want):
     assert n.days(raw) == want
 
 
-@pytest.mark.parametrize("raw,want", [("SIX", "6"), ("02", "2"), ("CO No. 3", "3"), ("3A", "3A"), ("0", "0"), (None, None)])
+@pytest.mark.parametrize(
+    "raw,want", [("SIX", "6"), ("02", "2"), ("CO No. 3", "3"), ("3A", "3A"), ("0", "0"), (None, None)]
+)
 def test_change_order_number(raw, want):
     assert n.co_number(raw) == want
 
